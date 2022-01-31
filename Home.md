@@ -1,1 +1,4 @@
-Welcome to the Forza-Horizion-5-Documentation wiki!
+# Welcome!
+me and some friends were annoyed with the lack of documentation for Forza Horizion 5's Event labs rules of play feature. i'll keep this up to date whenever i see new features.
+
+some of my descriptions may not be quite accurate to how any function might work so please let me know at
