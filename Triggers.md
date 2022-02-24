@@ -30,12 +30,12 @@ Ex:
 ***
 
 ### Continuous
-Triggers every .1 of a second for specific players
+Triggers every .01 of a second for specific players
 
 ***
 
 ### Continuous (Per Player)
-Triggers every .1 of a second for all players
+Triggers every .01 of a second for all players
 
 ***
 
